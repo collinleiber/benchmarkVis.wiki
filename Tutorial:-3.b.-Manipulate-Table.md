@@ -2,6 +2,6 @@
 
 ---
 
-[**Next - Create Plots**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-3.c.-Create-Plots)
+[**Next - 3.c. Create Plots**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-3.c.-Create-Plots)
 
-[**Back - Load Benchmark**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-3.a.-Load-Benchmark)
+[**Back - 3.a. Load Benchmark**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-3.a.-Load-Benchmark)
