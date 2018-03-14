@@ -18,4 +18,4 @@ The benchmarks themselves are not generated with this package. They have to be i
 
 # Tutorial
 
-![www.google.de](http://i.imgur.com/t3ZYodb.gif)
+[Start Tutorial](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-1.-Data-Structure)
