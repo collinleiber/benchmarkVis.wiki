@@ -14,6 +14,6 @@ If you don't know the needed arguments of a special plot, take a look into the p
 
 ---
 
-[**Next - Contribute to benchmarkVis**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-4.-Contribute-to-benchmarkVis)
+[**Next - 4. Contribute to benchmarkVis**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-4.-Contribute-to-benchmarkVis)
 
-[**Back - Load Benchmark**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-2.a.-Load-Benchmark)
+[**Back - 2.a. Load Benchmark**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-2.a.-Load-Benchmark)
