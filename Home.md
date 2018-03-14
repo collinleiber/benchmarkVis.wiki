@@ -18,4 +18,6 @@ The benchmarks themselves are not generated with this package. They have to be i
 
 # Tutorial
 
+The easiest way to get started with benchmarkVis is with our Tutorial. Just click the link below and learn all about the package features:
+
 [Start Tutorial](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-1.-Data-Structure)
