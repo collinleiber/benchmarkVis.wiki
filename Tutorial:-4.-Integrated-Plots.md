@@ -20,13 +20,13 @@ In this chapter we want to show a few examples of the charts already implemented
 
 Method: `createScatterPlot`
 
-[[/images/scatterPlot.png]]
+[[/images/plots/scatterPlot.png]]
 
 ### Rank Plot
 
 Method: `createRankPlot`
 
-[[/images/rankPlot.png]]
+[[/images/plots/rankPlot.png]]
 
 ### Box Plot
 
@@ -34,11 +34,11 @@ Method: `createBoxPlot`
 
 Parameter: `violin = FALSE`
 
-[[/images/boxPlotF.png]]
+[[/images/plots/boxPlotF.png]]
 
 Parameter: `violin = TRUE`
 
-[[/images/boxPlotT.png]]
+[[/images/plots/boxPlotT.png]]
 
 ### Bar Plot
 
@@ -46,29 +46,29 @@ Method: `createBarPlot`
 
 Parameter: `group.problems = FALSE`
 
-[[/images/barPlotF.png]]
+[[/images/plots/barPlotF.png]]
 
 Parameter: `group.problems = TRUE`
 
-[[/images/barPlotT.png]]
+[[/images/plots/barPlotT.png]]
 
 ### Rank Matrix Bar Plot
 
 Method: `createRankMatrixBarPlot`
 
-[[/images/rankMatrixBarPlot.png]]
+[[/images/plots/rankMatrixBarPlot.png]]
 
 ### Radar Plot
 
 Method: `createRadarPlot`
 
-[[/images/RadarPlot.png]]
+[[/images/plots/radarPlot.png]]
 
 ### Parallel Coordinates Plot
 
 Method: `createParallelCoordinatesPlot`
 
-[[/images/parallelCoordinatesPlot.png]]
+[[/images/plots/parallelCoordinatesPlot.png]]
 
 ## List Plots
 
@@ -78,23 +78,23 @@ Method: `createListLinePlot`
 
 Parameter: `cumulative.function = "id"`
 
-[[/images/listLinePlotId.png]]
+[[/images/plots/listLinePlotId.png]]
 
 Parameter: `cumulative.function = "mean"`
 
-[[/images/listLinePlotMean.png]]
+[[/images/plots/listLinePlotMean.png]]
 
 ### List Rank Matrix Bar Plot
 
 Method: `createListRankMatrixBarPlot`
 
-[[/images/listRankMatrixBarPlot.png]]
+[[/images/plots/listRankMatrixBarPlot.png]]
 
 ### List Density Plot
 
 Method: `createListDensityPlot`
 
-[[/images/listDensityPlot.png]]
+[[/images/plots/listDensityPlot.png]]
 
 ## Iteration Plots
 
@@ -104,17 +104,17 @@ Method: `createIterationLinePlot`
 
 Parameter: `cumulative.function = "id"`
 
-[[/images/iterationLinePlotId.png]]
+[[/images/plots/iterationLinePlotId.png]]
 
 Parameter: `cumulative.function = "mean"`
 
-[[/images/iterationLinePlotMean.png]]
+[[/images/plots/iterationLinePlotMean.png]]
 
 ### Iteration Parameter Plot
 
 Method: `createIterationParameterPlot`
 
-[[/images/iterationParameterPlot.png]]
+[[/images/plots/iterationParameterPlot.png]]
 
 ### Iteration Dual Parameter Plot
 
@@ -122,11 +122,11 @@ Method: `createIterationDualParameterPlot`
 
 Parameter: `plot.area = FALSE`
 
-[[/images/iterationDualParameterPlotF.png]]
+[[/images/plots/iterationDualParameterPlotF.png]]
 
 Parameter: `plot.area = TRUE`
 
-[[/images/iterationDualParameterPlotT.png]]
+[[/images/plots/iterationDualParameterPlotT.png]]
 
 ---
 
