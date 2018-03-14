@@ -2,6 +2,6 @@
 
 ---
 
-[**Next - 2.a.Load Benchmark**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-2.a.-Load-Benchmark)
+[**Next - 2.a. Load Benchmark**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-2.a.-Load-Benchmark)
 
 [**Back - 1. Data Structure**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-1.-Data-Structure)
