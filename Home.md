@@ -14,18 +14,20 @@ The benchmarks themselves are not generated with this package. They have to be i
 
 The easiest way to get started with benchmarkVis is with our Tutorial. 
 
-__Tutorial__
+**Tutorial**
 
 * [1. Data Structure](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-1.-Data-Structure)
 * [2. R Shell](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-2.-R-Shell)
     * [2.1. Load Benchmark](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-2.1.-Load-Benchmark)
-    * [2.2. Create Plots](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-2.2.-Create-Plots)
+    * [2.2. Manipulate Table](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-2.2.-Manipulate-Table)
+    * [2.3. Create Plots](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-2.3.-Create-Plots)
 * [3. Shiny Application](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-3.-Shiny-Application)
     * [3.1. Load Benchmark](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-3.1.-Load-Benchmark)
     * [3.2. Manipulate Table](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-3.2.-Manipulate-Table)
     * [3.3. Create Plots](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-3.3.-Create-Plots)
     * [3.4. Integrate Local Plots](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-3.4.-Integrate-Local-Plots)
-* [4. Contribute to benchmarkVis](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-4.-Contribute-to-benchmarkVis)
+* [4. Integrated Plots](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-4.-Integrated-Plots)
+* [5. Contribute to benchmarkVis](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-5.-Contribute-to-benchmarkVis)
 
 Just click the link below and learn all about the package features:
 
