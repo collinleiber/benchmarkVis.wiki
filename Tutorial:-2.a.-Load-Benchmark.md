@@ -49,4 +49,4 @@ This way you can be certain all methods are working properly.
 
 [**Next - Create Plots**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-2.b.-Create-Plots)
 
-[**Back - R Shell**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-2.-R-Shelle)
+[**Back - R Shell**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-2.-R-Shell)
