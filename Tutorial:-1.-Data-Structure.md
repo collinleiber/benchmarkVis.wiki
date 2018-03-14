@@ -14,6 +14,6 @@ One special case occurs if you change algorithm parameters through multiple iter
 
 ---
 
-[**Next - R Shell**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-2.-R-Shell)
+[**Next - 2. R Shell**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-2.-R-Shell)
 
-[**Next - Shiny Application**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-3.-Shiny-Application)
+[**Next - 3. Shiny Application**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-3.-Shiny-Application)
