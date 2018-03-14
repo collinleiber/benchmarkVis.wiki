@@ -47,6 +47,6 @@ This way you can be certain all methods are working properly.
 
 ---
 
-[**Next - 2.2. Create Plots**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-2.2.-Create-Plots)
+[**Next - 2.2. Manipulate Table**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-2.2.-Manipulate-Table)
 
 [**Back - 2. R Shell**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-2.-R-Shell)
