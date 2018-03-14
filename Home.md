@@ -18,4 +18,4 @@ The benchmarks themselves are not generated with this package. They have to be i
 
 # Tutorial
 
-[Click me](http://www.google.com){: .btn}
+![](http://i.imgur.com/t3ZYodb.gif)
