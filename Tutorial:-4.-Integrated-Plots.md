@@ -1,4 +1,10 @@
-. 
+As mentioned in chapter [2.3. Create Plots] you can see a full list of all available plots with the method:
+
+```
+listPlots()
+```
+
+In this chapter we want to show a few examples of the charts already implemented within the benchmarkVis package.
 
 ---
 
