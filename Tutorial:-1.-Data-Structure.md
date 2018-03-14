@@ -11,3 +11,11 @@ As you can see, each column has a fixed name and data type. Also some of the col
 The table can contain any number of measures and lists. It is just important that at least one column of type measure or list is contained and that the column names start with "measure." / "list.".
 
 One special case occurs if you change algorithm parameters through multiple iterations. If this is the case you need to add the numeric field `iteration` to the algorithm.parameters list of the specified algorithm. It is important that this value is defined for every entry of the algorithm and that no value occurs multiple times.
+
+---
+
+[**Next - R Shell**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-2.-R-Shell)
+
+[**Next - Shiny Application**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-3.-Shiny-Application)
+
+[**Back - Data Structure**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-1.-Data-Structure)
