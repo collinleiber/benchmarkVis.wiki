@@ -4,7 +4,21 @@ The main feature of the package is to create different kinds of plots. These can
 * List plots
 * Iteration plots
 
-To see a list with all possible charts use the method:
+Following list should give an overview about all implemented plots and their corresponding group.
+
+| Measure Plot | List Plot | Iteration Plot |
+|---|---|---|
+| Rank Matrix Bar Plot | Rank Matrix Bar Plot | Parameter Plot |
+| Scatter Plot | Density Plot | Dual Parameter Plot |
+| Summary Plot | Line Plot | Line Plot |
+| Box Plot | Density Rank Plot | |
+| Bar Plot | | |
+| Parallel Coordinates Plot | | |
+| Radar Plot | | |
+| Rank Plot | | |
+
+There is no guarantee that the list provided above is up to date. 
+To see a full list with all possible charts use the method:
 
 ```
 listPlots()
