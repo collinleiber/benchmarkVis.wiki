@@ -26,7 +26,7 @@ The easiest way to get started with benchmarkVis is with our Tutorial.
     * [3.2. Manipulate Table](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-3.2.-Manipulate-Table)
     * [3.3. Create Plots](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-3.3.-Create-Plots)
     * [3.4. Integrate Local Plots](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-3.4.-Integrate-Local-Plots)
-* [4. Integrated Plots](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-4.-Integrated-Plots)
+* [4. Implemented Plots](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-4.-Implemented-Plots)
 * [5. Example Use Case](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-5.-Example-Use-Case)
 * [6. Contribute to benchmarkVis](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-6.-Contribute-to-benchmarkVis)
 
