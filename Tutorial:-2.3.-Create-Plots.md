@@ -28,6 +28,6 @@ If you don't know the needed arguments of a special plot, take a look into the p
 
 ---
 
-[**Next - 4. Integrated Plots**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-4.-Integrated-Plots)
+[**Next - 3. Shiny Application**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-3.-Shiny-Application)
 
 [**Back - 2.2. Load Benchmark**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-2.2.-Manipulate-Table)
