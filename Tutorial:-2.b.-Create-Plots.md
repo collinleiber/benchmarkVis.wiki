@@ -11,3 +11,9 @@ listPlots()
 ```
 
 If you don't know the needed arguments of a special plot, take a look into the package documentation.
+
+---
+
+[**Next - Contribute to benchmarkVis**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-4.-Contribute-to-benchmarkVis)
+
+[**Back - Load Benchmark**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-2.a.-Load-Benchmark)
