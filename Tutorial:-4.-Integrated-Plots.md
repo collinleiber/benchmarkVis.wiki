@@ -1,4 +1,4 @@
-As mentioned in chapter [2.3. Create Plots] you can see a full list of all available plots with the method:
+As mentioned in chapter [2.3. Create Plots](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-2.3.-Create-Plots) you can see a full list of all available plots with the method:
 
 ```
 listPlots()
