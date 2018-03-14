@@ -1,11 +1,5 @@
 Welcome to the benchmarkVis wiki!
 
-# Content
-
-* [Load Benchmark](https://github.com/collinleiber/benchmarkVis/wiki/Load-Benchmark)
-* [Create Plots](https://github.com/collinleiber/benchmarkVis/wiki/Create-Plots)
-* [Shiny Application](https://github.com/collinleiber/benchmarkVis/wiki/Shiny-Application)
-
 # Description
 
 The purpose of the package is to provide a flexible and simple to use framework to visualize benchmark results. 
@@ -18,6 +12,21 @@ The benchmarks themselves are not generated with this package. They have to be i
 
 # Tutorial
 
-The easiest way to get started with benchmarkVis is with our Tutorial. Just click the link below and learn all about the package features:
+The easiest way to get started with benchmarkVis is with our Tutorial. 
+
+__Tutorial__
+
+* [1. Data Structure](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-1.-Data-Structure)
+* [2. R Shell](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-2.-R-Shell)
+    * [2.1. Load Benchmark](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-2.1.-Load-Benchmark)
+    * [2.2. Create Plots](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-2.2.-Create-Plots)
+* [3. Shiny Application](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-3.-Shiny-Application)
+    * [3.1. Load Benchmark](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-3.1.-Load-Benchmark)
+    * [3.2. Manipulate Table](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-3.2.-Manipulate-Table)
+    * [3.3. Create Plots](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-3.3.-Create-Plots)
+    * [3.4. Integrate Local Plots](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-3.4.-Integrate-Local-Plots)
+* [4. Contribute to benchmarkVis](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-4.-Contribute-to-benchmarkVis)
+
+Just click the link below and learn all about the package features:
 
 [**Start Tutorial**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-1.-Data-Structure)
