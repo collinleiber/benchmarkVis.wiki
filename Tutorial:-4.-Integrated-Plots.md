@@ -6,6 +6,10 @@ listPlots()
 
 In this chapter we want to show a few examples of the charts already implemented within the benchmarkVis package.
 
+### Parallel Coordinates Plot
+
+[[/images/parallelCoordinates.png]]
+
 ---
 
 [**Next - 5. Contribute to benchmarkVis**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-5.-Contribute-to-benchmarkVis)
