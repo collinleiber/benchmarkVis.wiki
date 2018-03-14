@@ -14,6 +14,6 @@ If you don't know the needed arguments of a special plot, take a look into the p
 
 ---
 
-[**Next - 4. Contribute to benchmarkVis**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-4.-Contribute-to-benchmarkVis)
+[**Next - 4. Integrated Plots**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-4.-Integrated-Plots)
 
-[**Back - 2.1. Load Benchmark**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-2.1.-Load-Benchmark)
+[**Back - 2.2. Load Benchmark**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-2.2.-Manipulate-Table)
