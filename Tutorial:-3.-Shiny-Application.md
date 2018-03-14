@@ -6,6 +6,6 @@ Next you need to switch to the `Plots` menu, where you can create all kinds of c
 
 ---
 
-[**Next - Load Benchmark**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-3.a.-Load-Benchmark)
+[**Next - 3.1. Load Benchmark**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-3.a.-Load-Benchmark)
 
-[**Back - Data Structure**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-1.-Data-Structure)
+[**Back - 1. Data Structure**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-1.-Data-Structure)
