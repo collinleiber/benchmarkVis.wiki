@@ -54,6 +54,18 @@ checkStructure(dt)
 
 If it returnes `TRUE` everything it fine else it will result in an error.
 
+You can use the created data table with the shiny application by saving it as a csv or json file. Just use:
+
+```
+csvExport(dt)
+```
+
+or
+
+```
+jsonExport(dt)
+```
+
 # 4. Use a provided wrapper
 
 Use a R benchmark package for which a wrapper is provided
