@@ -1,6 +1,6 @@
-# Input data structure
+In this section we will describe the input data structure of the benchmarkVis package. It consists of a table of the following structure:
 
-In this section we will describe the input data structure for the benchmarkVis package. It consists of a table of the following structure:
+# Input data table
 
 | problem | problem.parameter | algorithm | algorithm.parameter | replication | replication.parameter | measure.1 | measure.2 | list.1 | list.2 |
 |---|---|---|---|---|---|---|---|---|---|
