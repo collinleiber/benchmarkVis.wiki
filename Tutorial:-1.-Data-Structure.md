@@ -89,8 +89,6 @@ An example input line would look as follows:
 
 If you are still not exactly sure how to design a compatible csv file take a look at the example file `ml.example.csv` at [Link](https://github.com/collinleiber/benchmarkVis/blob/master/inst/extdata/ml.example.csv).
 
-After the import a structure check will be run to see if everything is correct.
-
 # 3. Use json file
 
 Using a json file works similar to a csv file. One difference is that vectors can direclty be defined as json arrays instead of a string. The input parameter lists still have to be desinged as stated in "#2. Use csv file".
@@ -111,8 +109,6 @@ An example json entry would be (notice that all entries have to be inside a json
 ```
 
 You can find a complete json example at `ml.example2.json` at [Link](https://github.com/collinleiber/benchmarkVis/blob/master/inst/extdata/ml.example2.json).
-
-Also for this import strategy a structure check will be executed.
 
 # 4. Use a provided wrapper
 
