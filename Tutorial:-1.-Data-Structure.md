@@ -17,8 +17,8 @@ One special case occurs if you change algorithm parameters through multiple iter
 There are several ways to load your benchmark data into the benchmarkVis application. These are:
 
 1. Create the table directly with R
-2. Load csv file
-3. Load json file
+2. Use csv file
+3. Use json file
 4. Use a provided wrapper
 
 ## 1. Create table directly with R
@@ -66,7 +66,7 @@ or
 jsonExport(dt)
 ```
 
-# 2. Load csv file
+# 2. Use csv file
 
 A second option is to create your input benchmark result as a csv file. This is a very flexible way to use your benchmark result with the benchmarkVis package. If you choose this there are two things you have to consider:
 
@@ -88,7 +88,31 @@ An example input line would look as follows:
 ```
 
 If you are still not exactly sure how to design a compatible csv file take a look at the example file `ml.example.csv` at [Link](https://github.com/collinleiber/benchmarkVis/blob/master/inst/extdata/ml.example.csv).
+
 After the import a structure check will be run to see if everything is correct.
+
+# 3. Use json file
+
+Using a json file works similar to a csv file. One difference is that vectors can direclty be defined as json arrays instead of a string. The input parameter lists still have to be desinged as stated in "#2. Use csv file".
+
+An example json entry would be (notice that all entries have to be inside a json array):
+
+```
+{
+    "problem": "problemA",
+    "problem.parameter": "list(para1= 'xyz', para2 = 15)",
+    "algorithm": "algorithm1",
+    "algorithm.parameter": "list(para1 = 'test')",
+    "replication": "none",
+    "replication.parameter": "list()",
+    "measure.abc": 12,
+    "list.measure": [1, 2, 3]
+  }
+```
+
+You can find a complete json example at the example file `ml.example2.json` at [Link](https://github.com/collinleiber/benchmarkVis/blob/master/inst/extdata/ml.example2.json).
+
+Also for this import strategy a structure check will be executed.
 
 # 4. Use a provided wrapper
 
