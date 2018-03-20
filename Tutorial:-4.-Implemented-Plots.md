@@ -130,6 +130,6 @@ Parameter: `plot.area = TRUE`
 
 ---
 
-[**Next - 5. Example Use Case**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-5.-Example-Use-Case)
+[**Next - 5. Example Use Case**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-5.-Example-Use-Cases)
 
 [**Back - 3.4. Integrate Local Plots**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-3.4.-Integrate-Local-Plots)
