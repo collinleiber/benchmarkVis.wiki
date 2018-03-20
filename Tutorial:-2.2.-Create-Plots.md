@@ -34,7 +34,7 @@ createListLinePlot(table, "list", "min", TRUE)
 
 This result in something like:
 
-[[/images/plots/boxPlotF.png]]
+[[/images/plots/barPlotF.png]]
 
 If you don't know the needed arguments of a specific plot, take a look into the package documentation. As most of the plots are created with plotly you can interactivly change the visualization.
 
