@@ -110,13 +110,25 @@ An example json entry would be (notice that all entries have to be inside a json
   }
 ```
 
-You can find a complete json example at the example file `ml.example2.json` at [Link](https://github.com/collinleiber/benchmarkVis/blob/master/inst/extdata/ml.example2.json).
+You can find a complete json example at `ml.example2.json` at [Link](https://github.com/collinleiber/benchmarkVis/blob/master/inst/extdata/ml.example2.json).
 
 Also for this import strategy a structure check will be executed.
 
 # 4. Use a provided wrapper
 
-Use a R benchmark package for which a wrapper is provided
+The last option is to use a R benchmark package for which a wrapper is provided. The wrappers will automatically transform a regular result of the specified package into the desired data table form. To see a full list of compatible wrappers use following function:
+
+```
+listWrappers()
+```
+
+If you want to use a benchmark table created with one of the wrappers from the shiny application you have to save it first as "RDS" file.
+
+```
+saveRDS(table, file = "PATH/file.rds")
+```
+
+Then it can later be loaded with a file wrapper.
 
 ---
 
