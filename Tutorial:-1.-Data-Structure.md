@@ -52,7 +52,7 @@ To check if your created data table is really compatible with the benchmarkVis p
 checkStructure(dt)
 ```
 
-If it returnes `TRUE` everything it fine else it will result in an error.
+If it returnes `TRUE` everything is fine else it will result in an error. For all other input strategies this structure check is executed automatically.
 
 You can use the created data table with the shiny application by saving it as a csv or json file. Just use:
 
@@ -65,6 +65,30 @@ or
 ```
 jsonExport(dt)
 ```
+
+# 2. Load csv file
+
+A second option is to create your input benchmark result as a csv file. This is a very flexible way to use your benchmark result with the benchmarkVis package. If you choose this there are two things you have to consider:
+
+* For the parameter lists your input has to be of following structure:
+  ```
+  "list(numeric.field = variable, character.field = 'example.string')"
+  ```
+  The list entry has to start and end with double quotes. Beware that a character input in the list needs a extra single quotation!
+* For the vector columns the input needs to look like:
+  ```
+  "c(value1, value2, value3)"
+  ```
+  It also has to start and end with double quotes.
+
+An example input line would look as follows:
+
+```
+"problemA","list(para1= 'xyz', para2 = 15)","algorithm1","list(para1 = 'test')","none","list()",12,"c(1,2,3)"
+```
+
+If you are still not exactly sure how to design a compatible csv file take a look at the example file `ml.example.csv` at [Link](https://github.com/collinleiber/benchmarkVis/blob/master/inst/extdata/ml.example.csv).
+After the import a structure check will be run to see if everything is correct.
 
 # 4. Use a provided wrapper
 
