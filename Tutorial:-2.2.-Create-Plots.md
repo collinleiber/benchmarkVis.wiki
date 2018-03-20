@@ -24,7 +24,14 @@ To see a full list with all possible charts use the method:
 listPlots()
 ```
 
-If you don't know the needed arguments of a special plot, take a look into the package documentation.
+The creation of a benchmark visualization is pretty simple. Examples:
+
+```
+createBarPlot(table, "measure")
+createListLinePlot(table, "list", "min", TRUE)
+```
+
+If you don't know the needed arguments of a specific plot, take a look into the package documentation.
 
 ---
 
