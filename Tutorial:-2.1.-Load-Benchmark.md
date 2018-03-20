@@ -1,8 +1,6 @@
-# Import data
+As stated before, there are several ways to load your data into the benchmarkVis package.
 
-As stated before, there are several ways to use your data in the benchmarkVis package.
-
-### Use a csv file 
+# Use a csv file 
 
 The most flexible way is to create your benchmark result as a csv file and import the csv file direclty into the package. This is done through:
 
