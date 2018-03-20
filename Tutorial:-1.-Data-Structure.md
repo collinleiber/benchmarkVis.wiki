@@ -122,7 +122,7 @@ The last option is to use a R benchmark package for which a wrapper is provided.
 listWrappers()
 ```
 
-If you want to use a benchmark table created with one of the wrappers from the shiny application you have to save it first as "RDS" file.
+If you want to use a benchmark table created with one of the wrappers from the shiny application, you have to save it as a "RDS" file first.
 
 ```
 saveRDS(table, file = "PATH/file.rds")
