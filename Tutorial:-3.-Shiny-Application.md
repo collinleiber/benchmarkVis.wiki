@@ -8,4 +8,4 @@ Next you need to switch to the `Plots` menu, where you can create all kinds of c
 
 [**Next - 3.1. Load Benchmark**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-3.1.-Load-Benchmark)
 
-[**Back - 2.3. Create Plots**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-2.3.-Create-Plots)
+[**Back - 2.2. Create Plots**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-2.2.-Create-Plots)
