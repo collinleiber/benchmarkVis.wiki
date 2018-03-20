@@ -30,4 +30,4 @@ If you don't know the needed arguments of a special plot, take a look into the p
 
 [**Next - 3. Shiny Application**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-3.-Shiny-Application)
 
-[**Back - 2.2. Load Benchmark**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-2.2.-Manipulate-Table)
+[**Back - 2.1. Load Benchmark**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-2.1.-Load-Benchmark)
