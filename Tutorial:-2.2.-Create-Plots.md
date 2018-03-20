@@ -9,13 +9,14 @@ Following list should give an overview about all implemented plots and their cor
 | Measure Plot | List Plot | Iteration Plot |
 |---|---|---|
 | Rank Matrix Bar Plot | Rank Matrix Bar Plot | Parameter Plot |
-| Scatter Plot | Density Plot | Dual Parameter Plot |
+| Density Plot | Density Plot | Dual Parameter Plot |
 | Summary Plot | Line Plot | Line Plot |
-| Box Plot | Density Rank Plot | |
-| Bar Plot | | |
+| Scatter Plot | Dual Measure Plot | Dual Measure Plot |
+| Bar Plot | Density Rank Plot | |
 | Parallel Coordinates Plot | | |
 | Radar Plot | | |
 | Rank Plot | | |
+| Box Plot | | |
 
 There is no guarantee that the list provided above is up to date. 
 To see a full list with all possible charts use the method:
