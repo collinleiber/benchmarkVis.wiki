@@ -74,12 +74,12 @@ A second option is to create your input benchmark result as a csv file. This is 
   ```
   "list(numeric.field = variable, character.field = 'example.string')"
   ```
-  The list entry has to start and end with double quotes. Beware that a character input in the list needs a extra single quotation!
+  The list entry has to start and end with a double quotation. Beware that a character input in the list needs a extra single quotation!
 * For the vector columns the input needs to look like:
   ```
   "c(value1, value2, value3)"
   ```
-  It also has to start and end with double quotes.
+  It also has to start and end with double quotation.
 
 An example input line would look as follows:
 
