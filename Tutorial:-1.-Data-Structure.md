@@ -35,7 +35,7 @@ replication = c("none", "none", "none")
 replication.parameter = list(list(), list(), list())
 measure.abc = c(16, 23, 52)
 list.measure = list(c(1, 2, 3), c(1, 2, 5), c(3, 5, 3))
-dt = data.table(problem, problem.parameter, algorithm, algorithm.parameter, replication, measure.abc, list.measure)
+dt = data.table(problem, problem.parameter, algorithm, algorithm.parameter, replication, replication.parameter, measure.abc, list.measure)
 ```
 
 This will result in:
