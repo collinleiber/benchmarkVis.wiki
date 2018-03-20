@@ -1,6 +1,6 @@
 In this section we will describe the input data structure of the benchmarkVis package. It consists of a table of the following structure:
 
-# Input data table
+# Compatible data table
 
 | problem | problem.parameter | algorithm | algorithm.parameter | replication | replication.parameter | measure.1 | measure.2 | list.1 | list.2 |
 |---|---|---|---|---|---|---|---|---|---|
@@ -11,6 +11,52 @@ As you can see, each column has a fixed name and data type. Also some of the col
 The table can contain any number of measures and lists. It is just important that at least one column of type measure or list is contained and that the column names start with "measure." / "list.".
 
 One special case occurs if you change algorithm parameters through multiple iterations. If this is the case you need to add the numeric field `iteration` to the algorithm.parameters list of the specified algorithm. It is important that this value is defined for every entry of the algorithm and that no value occurs multiple times.
+
+# Input Data Types
+
+There are several ways to load your benchmark data into the benchmarkVis application. These are:
+
+1. Create the table directly with R
+2. Load csv file
+3. Load json file
+4. Use a provided wrapper
+
+## 1. Create table directly with R
+
+You can create the [data table](https://cran.r-project.org/web/packages/data.table/index.html) directly in R:
+
+```
+library(data.table)
+problem = c("Problem A", "Problem B", "Problem C")
+problem.parameter = list(list(parameter.a = 2, parameter.b = "xyz"), list(parameter.a = 4), list())
+algorithm = c("algorithm1", "algorithm2", "algorithm3")
+algorithm.parameter = list(list(), list(parameter = "test"), list())
+replication = c("none", "none", "none")
+replication.parameter = list(list(), list(), list())
+measure.abc = c(16, 23, 52)
+list.measure = list(c(1, 2, 3), c(1, 2, 5), c(3, 5, 3))
+dt = data.table(problem, problem.parameter, algorithm, algorithm.parameter, replication, measure.abc, list.measure)
+```
+
+This will result in:
+
+| problem | problem.parameter | algorithm | algorithm.parameter | replication | replication.parameter | measure.abc | list.measure |
+|---|---|---|---|---|---|---|---|
+| "Problem A" | list(parameter.a = 2, parameter.b = "xyz")| "algorithm1" | list() | "none" | list() | 16 | c(1, 2, 3) |
+| "Problem B" | list(parameter.a = 4) | "algorithm2" | list(parameter = "test") | "none" | list() | 23 | c(1, 2, 5) |
+| "Problem C" | list() | "algorithm3" | list() | "none" | list() | 52 | c(3, 5, 3) |
+
+To check if your created data table is really compatible with the benchmarkVis package it is recommended to use following method:
+
+```
+checkStructure(dt)
+```
+
+If it returnes `TRUE` everything it fine else it will result in an error.
+
+# 4. Use a provided wrapper
+
+Use a R benchmark package for which a wrapper is provided
 
 ---
 
