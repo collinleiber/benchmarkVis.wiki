@@ -66,7 +66,7 @@ or
 jsonExport(dt)
 ```
 
-# 2. Use csv file
+## 2. Use csv file
 
 A second option is to create your input benchmark result as a csv file. This is a very flexible way to use your benchmark result with the benchmarkVis package. If you choose this there are two things you have to consider:
 
@@ -89,7 +89,7 @@ An example input line would look as follows:
 
 If you are still not exactly sure how to design a compatible csv file take a look at the example file `ml.example.csv` at [Link](https://github.com/collinleiber/benchmarkVis/blob/master/inst/extdata/ml.example.csv).
 
-# 3. Use json file
+## 3. Use json file
 
 Using a json file works similar to a csv file. One difference is that vectors can direclty be defined as json arrays instead of a string. The input parameter lists still have to be desinged as stated in "#2. Use csv file".
 
@@ -110,7 +110,7 @@ An example json entry would be (notice that all entries have to be inside a json
 
 You can find a complete json example at `ml.example2.json` at [Link](https://github.com/collinleiber/benchmarkVis/blob/master/inst/extdata/ml.example2.json).
 
-# 4. Use a provided wrapper
+## 4. Use a provided wrapper
 
 The last option is to use a R benchmark package for which a wrapper is provided. The wrappers will automatically transform a regular result of the specified package into the desired data table form. To see a full list of compatible wrappers use following function:
 
