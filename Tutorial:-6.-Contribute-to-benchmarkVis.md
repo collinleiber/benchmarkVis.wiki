@@ -8,10 +8,10 @@ Basically you can contribute new wrappers and plots.
 
 ## Contribute Plot
 
-There are a few rules regarding new plots. Best practise would be to create a new file named after your plot. Most important all the chart names have to be structured as followed:
+There are a few rules regarding new plots. Best practise would be to create a new file named after your plot. Most important all the method names to create charts have to be structured as followed:
 
 ```
-create***Plot
+create***Plot()
 ```
 
 Only if you stay with this convention your plot will be listed with the `listPlots()` method. Please provide a full documentation for your chart.
@@ -21,6 +21,12 @@ Next you need to advance the `getPrettyPlotList()` method in the `information.R`
 Last but not least it is good practise to create a new unit test for your chart. Therefore create a new test file in the `tests/testthat` directory named `test_check***Plot`.
 
 ## Contribute Wrapper
+
+A second contribution oportunity is the integration of new wrappers. As for the plots best practise would be to create a new file named after your wrapper. It is very important to name the method which calls your wrapper:
+
+```
+use***Wrapper()
+```
 
 ---
 
