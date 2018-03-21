@@ -31,6 +31,8 @@ If you just want to get a list with the plots that are usable with yur input dat
 getValidPlots(data.table)
 ```
 
+# Create Plot
+
 The creation of a benchmark visualization is pretty simple. Examples:
 
 ```
