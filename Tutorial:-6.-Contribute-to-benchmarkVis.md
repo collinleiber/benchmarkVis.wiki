@@ -2,7 +2,25 @@ If you plan to contribute to the benchmarkVis project we are really thankful. Pl
 
 # Guidelines
 
-...
+The first step would be to fork our repository. This way you can later create a pull request to integrate your changes into the project.
+
+Basically you can contribute new wrappers and plots.
+
+## Contribute Plot
+
+There are a few rules regarding new plots. Best practise would be to create a new file named after your plot. Most important all the chart names have to be structured as followed:
+
+```
+create***Plot
+```
+
+Only if you stay with this convention your plot will be listed with the `listPlots()` method. Please provide a full documentation for your chart.
+
+Next you need to advance the `getPrettyPlotList()` method in the `information.R` file in a way that it is able to handle the new plot. If you miss this step the unit tests will not pass.
+
+Last but not least it is good practise to create a new unit test for your chart. Therefore create a new test file in the `tests/testthat` directory named `test_check***Plot`.
+
+## Contribute Wrapper
 
 ---
 
