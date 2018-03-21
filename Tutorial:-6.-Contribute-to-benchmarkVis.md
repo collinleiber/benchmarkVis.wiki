@@ -1,4 +1,8 @@
-.
+If you plan to contribute to the benchmarkVis project we are really thankful. Please follow the guidelines so the integration of your code is as easy as possible.
+
+# Guidelines
+
+...
 
 ---
 
