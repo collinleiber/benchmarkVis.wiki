@@ -28,7 +28,7 @@ listPlots()
 If you just want to get a list with the plots that are usable with yur input data table use:
 
 ```
-getValidPlots()
+getValidPlots(data.table)
 ```
 
 The creation of a benchmark visualization is pretty simple. Examples:
