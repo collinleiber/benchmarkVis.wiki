@@ -28,6 +28,17 @@ A second contribution oportunity is the integration of new wrappers. As for the 
 use***Wrapper()
 ```
 
+This way the new wrapper will be listed if `listWrappers()` is called. Also a second method is needed which loads saved RDS files of the input object. Example:
+
+```
+use***FileWrapper = function(input.file) {
+  benchmark = readRDS(input.file)
+  return(use***Wrapper(benchmark))
+}
+```
+
+Please create a test for the new wrapper as described for new plots.
+
 ---
 
 [**Back - 5. Integrated Plots**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-5.-Example-Use-Cases)
