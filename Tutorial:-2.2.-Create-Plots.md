@@ -25,7 +25,7 @@ To see a full list with all possible charts use the method:
 listPlots()
 ```
 
-If you just want to get a list with the plots that are usable with yur input data table use:
+If you just want to get a list with the plots that are usable with your input data table use:
 
 ```
 getValidPlots(data.table)
