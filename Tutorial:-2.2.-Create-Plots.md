@@ -40,7 +40,7 @@ createBarPlot(table, "measure")
 createListLinePlot(table, "list", "min", TRUE)
 ```
 
-This result in something like:
+The result can look like:
 
 [[/images/plots/barPlotF.png]]
 
