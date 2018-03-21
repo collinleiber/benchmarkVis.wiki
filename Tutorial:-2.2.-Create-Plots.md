@@ -4,7 +4,7 @@ The main feature of the package is to create different kinds of plots. These can
 * List plots
 * Iteration plots
 
-Following list should give an overview about all implemented plots and their corresponding group.
+Following list gives an overview about all implemented plots and their corresponding group.
 
 | Measure Plot | List Plot | Iteration Plot |
 |---|---|---|
