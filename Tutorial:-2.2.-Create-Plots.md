@@ -8,11 +8,12 @@ Following list gives an overview about all implemented plots and their correspon
 
 | Measure Plot | List Plot | Iteration Plot |
 |---|---|---|
+| Dual Measure Plot | Dual Measure Plot | Dual Measure Plot |
 | Rank Matrix Bar Plot | Rank Matrix Bar Plot | Parameter Plot |
 | Density Plot | Density Plot | Dual Parameter Plot |
 | Summary Plot | Line Plot | Line Plot |
-| Scatter Plot | Dual Measure Plot | Dual Measure Plot |
 | Bar Plot | Density Rank Plot | |
+| Scatter Plot |
 | Parallel Coordinates Plot | | |
 | Radar Plot | | |
 | Rank Plot | | |
