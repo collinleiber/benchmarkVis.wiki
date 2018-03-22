@@ -22,11 +22,23 @@ Method: `createScatterPlot`
 
 [[/images/plots/scatterPlot.png]]
 
+### Density Plot
+
+Method: `createDensityPlot`
+
+[[/images/plots/densityPlot.png]]
+
 ### Dual Measure Plot
 
 Method: `createDualMeasurePlot`
 
 [[/images/plots/dualMeasurePlot.png]]
+
+### Summary Plot
+
+Method: `createSummaryPlot`
+
+[[/images/plots/summaryPlot.png]]
 
 ### Rank Plot
 
