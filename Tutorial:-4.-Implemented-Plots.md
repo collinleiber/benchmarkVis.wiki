@@ -140,6 +140,12 @@ Parameter: `cumulative.function = "mean"`
 
 [[/images/plots/iterationLinePlotMean.png]]
 
+### Iteration Dual Measure Plot
+
+Method: `createIterationDualMeasurePlot`
+
+[[/images/plots/iterationDualMeasurePlot.png]]
+
 ### Iteration Parameter Plot
 
 Method: `createIterationParameterPlot`
