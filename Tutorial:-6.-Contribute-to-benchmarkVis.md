@@ -28,7 +28,7 @@ A second contribution oportunity is the integration of new wrappers. As for the 
 use***Wrapper()
 ```
 
-This way the new wrapper will be listed if `listWrappers()` is called. Also a second method is needed which loads saved RDS files of the input object. Example:
+This way the new wrapper will be listed if `listWrappers()` is called. A second method is needed which loads saved RDS files of the input object. Example:
 
 ```
 use***FileWrapper = function(input.file) {
