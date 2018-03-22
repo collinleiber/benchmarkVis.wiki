@@ -102,6 +102,12 @@ Parameter: `cumulative.function = "mean"`
 
 [[/images/plots/listLinePlotMean.png]]
 
+### List Dual Measure Plot
+
+Method: `createListDualMeasurePlot`
+
+[[/images/plots/listDualMeasurePlot.png]]
+
 ### List Rank Matrix Bar Plot
 
 Method: `createListRankMatrixBarPlot`
@@ -113,6 +119,12 @@ Method: `createListRankMatrixBarPlot`
 Method: `createListDensityPlot`
 
 [[/images/plots/listDensityPlot.png]]
+
+### List Density Rank Plot
+
+Method: `createListDensityRankPlot`
+
+[[/images/plots/listDensityRankPlot.png]]
 
 ## Iteration Plots
 
