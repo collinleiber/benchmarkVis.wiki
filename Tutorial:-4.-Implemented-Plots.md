@@ -22,6 +22,12 @@ Method: `createScatterPlot`
 
 [[/images/plots/scatterPlot.png]]
 
+### Dual Measure Plot
+
+Method: `createDualMeasurePlot`
+
+[[/images/plots/dualMeasurePlot.png]]
+
 ### Rank Plot
 
 Method: `createRankPlot`
