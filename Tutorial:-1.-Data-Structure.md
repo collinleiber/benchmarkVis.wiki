@@ -118,7 +118,7 @@ The last option is to use a R benchmark package for which a wrapper is provided.
 listWrappers()
 ```
 
-If you want to use a benchmark result with the shiny application, you have to save it as a "RDS" file first.
+If you want to use a benchmark result with the shiny application, you have to save the unwrapped result as a "RDS" file first.
 
 ```
 saveRDS(table, file = "PATH/file.rds")
