@@ -8,15 +8,27 @@ Basically you can contribute new wrappers and plots.
 
 ## Contribute Plot
 
-There are a few rules regarding new plots. Best practise would be to create a new file named after your plot. Most important all the method names to create charts have to be structured as followed:
+There are a few rules regarding new plots. Best practise would be to create a new file named after your plot. Most important all the method names to create charts have to be structured in a special way.
+
+For Measure Plots:
 
 ```
 create***Plot()
 ```
 
-Only if you stay with this convention your plot will be listed with the `listPlots()` method. Please provide a full documentation for your chart.
+For List Plots:
 
-Next you need to advance the `getPrettyPlotList()` method in the `helpers.R` file in a way that it is able to handle the new plot. If you miss this step the unit tests will not pass.
+```
+createList***Plot()
+```
+
+For Iteration Plots:
+
+```
+createIteration***Plot()
+```
+
+Only if you stay to this convention your plot will be listed with the `listPlots()` method. Please provide a full documentation for your chart.
 
 Last but not least it is good practise to create a new unit test for your chart. Therefore create a new test file in the `tests/testthat` directory named `test_check***Plot`.
 
