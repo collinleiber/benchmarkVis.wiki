@@ -25,7 +25,7 @@ There are several ways to load your benchmark data into the benchmarkVis applica
 
 You can create the [data table](https://cran.r-project.org/web/packages/data.table/index.html) directly in R:
 
-```
+```r
 library(data.table)
 problem = c("Problem A", "Problem B", "Problem C")
 problem.parameter = list(list(parameter.a = 2, parameter.b = "xyz"), list(parameter.a = 4), list())
@@ -48,7 +48,7 @@ This will result in:
 
 To check if your created data table is really compatible with the benchmarkVis package it is recommended to use following method:
 
-```
+```r
 checkStructure(dt)
 ```
 
@@ -56,13 +56,13 @@ If it returnes `TRUE` everything is fine else it will result in an error. For al
 
 You can use the created data table with the shiny application by saving it as a csv or json file. Just use:
 
-```
+```r
 csvExport(dt)
 ```
 
 or
 
-```
+```r
 jsonExport(dt)
 ```
 
@@ -114,13 +114,13 @@ You can find a complete json example at `ml.example2.json` at [Link](https://git
 
 The last option is to use a R benchmark package for which a wrapper is provided. The wrappers will automatically transform a regular result of the specified package into the desired data table form. To see a full list of compatible wrappers use following function:
 
-```
+```r
 listWrappers()
 ```
 
 If you want to use a benchmark result with the shiny application, you have to save the unwrapped result as a "RDS" file first.
 
-```
+```r
 saveRDS(table, file = "PATH/file.rds")
 ```
 
