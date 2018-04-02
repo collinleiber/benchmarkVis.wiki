@@ -68,11 +68,11 @@ Parameter: `violin = TRUE`
 
 Method: `createBarPlot`
 
-Parameter: `group.problems = FALSE`
+Parameter: `group.color = FALSE`
 
 [[/images/plots/barPlotF.png]]
 
-Parameter: `group.problems = TRUE`
+Parameter: `group.color = TRUE`
 
 [[/images/plots/barPlotT.png]]
 
