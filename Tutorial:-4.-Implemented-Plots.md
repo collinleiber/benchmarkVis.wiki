@@ -1,6 +1,6 @@
 As mentioned in chapter [2.2. Create Plots](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-2.2.-Create-Plots) you can see a full list of all available plots with the method:
 
-```
+```r
 listPlots()
 ```
 
