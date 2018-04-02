@@ -12,7 +12,8 @@ Following list gives an overview about all implemented plots and their correspon
 | Rank Matrix Bar Plot | Rank Matrix Bar Plot | Parameter Plot |
 | Density Plot | Density Plot | Dual Parameter Plot |
 | Summary Plot | Line Plot | Line Plot |
-| Bar Plot | Density Rank Plot | |
+| Density Rank Plot | Density Rank Plot | |
+| Bar Plot | | |
 | Scatter Plot |
 | Parallel Coordinates Plot | | |
 | Radar Plot | | |
