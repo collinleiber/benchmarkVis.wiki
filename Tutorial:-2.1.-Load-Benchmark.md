@@ -4,14 +4,14 @@ As stated before, there are several ways to load your data into the benchmarkVis
 
 If you have a csv/json file which is structured as stated in [1. Data Structure](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-1.-Data-Structure) you can simply use following command to load your benchmark result:
 
-``` 
-csvImport(PATH.TO.CSV.File)
+```r
+csvImport("PATH.TO.CSV.File")
 ```
 
 or
 
-```
-jsonImport(PATH.TO.CSV.File)
+```r
+jsonImport("PATH.TO.JSON.File")
 ```
 
 After the import a structure check will be run to see if everything is correct.
@@ -20,7 +20,7 @@ After the import a structure check will be run to see if everything is correct.
 
 To import a benchmark result created with a package for which a wrapper is provided you can simply use the corresponding method. One example (in this case the microbenchmark wrapper) would be:
 
-```
+```r
 library(microbenchmark)
 x = runif(100)
 benchmark = microbenchmark(sqrt(x), x ^ 0.5)
@@ -30,7 +30,7 @@ table = useMicrobenchmarkWrapper(benchmark)
 
 You can get a full list of all wrappers with:
 
-```
+```r
 listWrappers()
 ```
 
@@ -55,7 +55,7 @@ Also for this import strategy a structure check will be executed.
 
 If you created your data table directly in R and already checked the structure with
 
-```
+```r
 checkStructure(data.table)
 ```
 
