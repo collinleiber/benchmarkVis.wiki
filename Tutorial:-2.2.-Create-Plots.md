@@ -22,13 +22,13 @@ Following list gives an overview about all implemented plots and their correspon
 There is no guarantee that the list provided above is up to date. 
 To see a full list with all possible charts use the method:
 
-```
+```r
 listPlots()
 ```
 
 If you just want to get a list with the plots that are usable with your input data table use:
 
-```
+```r
 getValidPlots(data.table)
 ```
 
