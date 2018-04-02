@@ -36,7 +36,7 @@ getValidPlots(data.table)
 
 The creation of a benchmark visualization is pretty simple. Examples:
 
-```
+```r
 createBarPlot(table, "measure")
 createListLinePlot(table, "list", "min", TRUE)
 ```
