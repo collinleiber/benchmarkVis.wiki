@@ -12,19 +12,19 @@ There are a few rules regarding new plots. Best practise would be to create a ne
 
 For Measure Plots:
 
-```r
+```
 create***Plot()
 ```
 
 For List Plots:
 
-```r
+```
 createList***Plot()
 ```
 
 For Iteration Plots:
 
-```r
+```
 createIteration***Plot()
 ```
 
@@ -36,13 +36,13 @@ Last but not least it is good practise to create a new unit test for your chart.
 
 A second contribution oportunity is the integration of new wrappers. As for the plots best practise would be to create a new file named after your wrapper. It is very important to name the method which calls your wrapper:
 
-```r
+```
 use***Wrapper()
 ```
 
 This way the new wrapper will be listed if `listWrappers()` is called. A second method is needed which loads saved RDS files of the input object. Example:
 
-```r
+```
 use***FileWrapper = function(input.file) {
   benchmark = readRDS(input.file)
   return(use***Wrapper(benchmark))
