@@ -28,6 +28,12 @@ Method: `createDensityPlot`
 
 [[/images/plots/densityPlot.png]]
 
+### Density Rank Plot
+
+Method: `createDensityRankPlot`
+
+[[/images/plots/densityRankPlot.png]]
+
 ### Dual Measure Plot
 
 Method: `createDualMeasurePlot`
@@ -107,6 +113,18 @@ Parameter: `cumulative.function = "mean"`
 Method: `createListDualMeasurePlot`
 
 [[/images/plots/listDualMeasurePlot.png]]
+
+### List Box Plot
+
+Method: `createListBoxPlot`
+
+[[/images/plots/listBoxPlot.png]]
+
+### List Scatter Plot
+
+Method: `createListScatterPlot`
+
+[[/images/plots/listScatterPlot.png]]
 
 ### List Rank Matrix Bar Plot
 
