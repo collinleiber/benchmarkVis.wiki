@@ -13,12 +13,12 @@ Following list gives an overview about all implemented plots and their correspon
 | Density Plot | Density Plot | Dual Parameter Plot |
 | Summary Plot | Line Plot | Line Plot |
 | Density Rank Plot | Density Rank Plot | |
-| Bar Plot | | |
-| Scatter Plot |
+| Box Plot | Box Plot | |
+| Scatter Plot | Scatter Plot | |
 | Parallel Coordinates Plot | | |
 | Radar Plot | | |
 | Rank Plot | | |
-| Box Plot | | |
+| Bar Plot | | |
 
 There is no guarantee that the list provided above is up to date. 
 To see a full list with all possible charts use the method:
