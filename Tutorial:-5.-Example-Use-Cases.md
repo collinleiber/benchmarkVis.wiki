@@ -5,9 +5,12 @@ To make getting started as easy as possible you can check out our example use ca
 ```r
 library(mlr)
 # Learners
-lrns = list(makeLearner("classif.lda"), makeLearner("classif.rpart"), makeLearner("classif.xgboost"), makeLearner("classif.randomForest"), makeLearner("classif.naiveBayes"), makeLearner("classif.ksvm"), makeLearner("classif.knn"))
+lrns = list(makeLearner("classif.lda"), makeLearner("classif.rpart"),
+ makeLearner("classif.xgboost"), makeLearner("classif.randomForest"),
+ makeLearner("classif.naiveBayes"), makeLearner("classif.ksvm"), makeLearner("classif.knn"))
 # Resampling strategies
-rdescs = list(makeResampleDesc("Subsample"), makeResampleDesc("Holdout"), makeResampleDesc("CV", iters = 5), makeResampleDesc("LOO"), makeResampleDesc("Bootstrap"))
+rdescs = list(makeResampleDesc("Subsample"), makeResampleDesc("Holdout"),
+ makeResampleDesc("CV", iters = 5), makeResampleDesc("LOO"), makeResampleDesc("Bootstrap"))
 # Tasks
 ring.task = convertMLBenchObjToTask("mlbench.ringnorm", n = 600)
 wave.task = convertMLBenchObjToTask("mlbench.waveform", n = 600)
