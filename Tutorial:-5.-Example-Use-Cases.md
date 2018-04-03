@@ -44,7 +44,7 @@ checkStructure(large.benchmark)
 
 The resulting benchmarkVis data table has 18 columns and 210 rows.
 
-For an easy interpretation following boxplot coulb be created:
+For an easy interpretation following boxplot could be created:
 
 [[/images/plots/largeBoxPlot.png]]
 
