@@ -48,7 +48,7 @@ For an easy interpretation one could for example create following boxplot:
 
 If you want to play with the result yourself you can load the example by:
 
-```
+```r
 data(large.benchmark)
 ```
 
