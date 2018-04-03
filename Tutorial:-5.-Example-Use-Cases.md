@@ -38,6 +38,8 @@ for (rdesc in rdescs) {
   large.benchmark = rbind(large.benchmark, benchmarkVis.dt)
 }
 
+# Check the structure
+checkStructure(large.benchmark)
 ```
 
 # Batchtools
