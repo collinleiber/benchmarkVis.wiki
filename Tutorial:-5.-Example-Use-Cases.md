@@ -46,6 +46,8 @@ The resulting benchmarkVis data table has 18 columns and 210 rows.
 
 For an easy interpretation one could for example create following boxplot:
 
+[[/images/plots/largeBoxPlot.png]]
+
 If you want to play with the result yourself you can load the example by:
 
 ```r
