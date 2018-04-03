@@ -35,7 +35,7 @@ for (rdesc in rdescs) {
   # Transform result
   benchmarkVis.dt = useMlrBenchmarkWrapper(bmr)
   # Combine single benchmarks
-  large.benchmark = rbind(large.benchmark, useMlrBenchmarkWrapper(benchmarkVis.dt))
+  large.benchmark = rbind(large.benchmark, benchmarkVis.dt)
 }
 
 ```
