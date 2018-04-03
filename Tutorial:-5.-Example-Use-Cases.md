@@ -17,7 +17,7 @@ rdescs = list(makeResampleDesc("Subsample"), makeResampleDesc("Holdout"),
 # Tasks
 ring.task = convertMLBenchObjToTask("mlbench.ringnorm", n = 600)
 wave.task = convertMLBenchObjToTask("mlbench.waveform", n = 600)
-data(BreastCancer, package = "mlbench") #Load data
+data(BreastCancer, package = "mlbench") # Load data
 df = BreastCancer
 df$Id = NULL # Remove column
 df = na.omit(df) # Remove rows which contain NAs
