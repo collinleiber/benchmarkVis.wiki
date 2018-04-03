@@ -4,13 +4,16 @@ To make getting started as easy as possible you can check out our example use ca
 
 ```r
 library(mlr)
+
 # Learners
 lrns = list(makeLearner("classif.lda"), makeLearner("classif.rpart"),
  makeLearner("classif.xgboost"), makeLearner("classif.randomForest"),
  makeLearner("classif.naiveBayes"), makeLearner("classif.ksvm"), makeLearner("classif.knn"))
+
 # Resampling strategies
 rdescs = list(makeResampleDesc("Subsample"), makeResampleDesc("Holdout"),
  makeResampleDesc("CV", iters = 5), makeResampleDesc("LOO"), makeResampleDesc("Bootstrap"))
+
 # Tasks
 ring.task = convertMLBenchObjToTask("mlbench.ringnorm", n = 600)
 wave.task = convertMLBenchObjToTask("mlbench.waveform", n = 600)
@@ -21,8 +24,10 @@ df = na.omit(df) # Remove rows which contain NAs
 df[, c(1:9)] = sapply(df[, c(1:9)], as.numeric) # Convert columns to numerics
 breast.cancer = makeClassifTask(id = "BreastCancer", data = df, target = "Class")
 tasks = list(iris.task, sonar.task, pid.task, ring.task, wave.task, breast.cancer)
+
 # Measures
 meas = list(mmce, ber, timetrain, acc, kappa, timepredict)
+
 # Create Benchmarks (you can just choose one resampling strategy for each benchmark)
 large.benchmark = data.table()
 for (rdesc in rdescs) {
