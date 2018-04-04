@@ -60,7 +60,33 @@ data(large.benchmark)
 
 # Python: scikit-learn benchmarks
 
+With this example we want to demonstrate how our package can easily be combined with tools outside of the R language.
+We will use the python packages [Penn Machine Learning Benchmarks](https://github.com/EpistasisLab/penn-ml-benchmarks)  and sklearn.
 
+Python code (example from pmlb):
+```python
+from sklearn.linear_model import LogisticRegression
+from sklearn.naive_bayes import GaussianNB
+from sklearn.model_selection import train_test_split
+
+from pmlb import fetch_data, classification_dataset_names
+
+logit_test_scores = []
+gnb_test_scores = []
+
+for classification_dataset in classification_dataset_names:
+    X, y = fetch_data(classification_dataset, return_X_y=True)
+    train_X, test_X, train_y, test_y = train_test_split(X, y)
+
+    logit = LogisticRegression()
+    gnb = GaussianNB()
+
+    logit.fit(train_X, train_y)
+    gnb.fit(train_X, train_y)
+
+    logit_test_scores.append(logit.score(test_X, test_y))
+    gnb_test_scores.append(gnb.score(test_X, test_y))
+```
 
 ---
 
