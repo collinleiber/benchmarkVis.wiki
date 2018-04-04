@@ -76,7 +76,7 @@ from pmlb import fetch_data, classification_dataset_names
 logit_test_scores = []
 gnb_test_scores = []
 
-for classification_dataset in classification_dataset_names:
+for classification_dataset in classification_dataset_names[0:12]:
     X, y = fetch_data(classification_dataset, return_X_y=True)
     train_X, test_X, train_y, test_y = train_test_split(X, y)
 
@@ -89,6 +89,8 @@ for classification_dataset in classification_dataset_names:
     logit_test_scores.append(logit.score(test_X, test_y))
     gnb_test_scores.append(gnb.score(test_X, test_y))
 ```
+
+As you can see the data structure is very flexible and can be used from all kinds of programming languages.
 
 ---
 
