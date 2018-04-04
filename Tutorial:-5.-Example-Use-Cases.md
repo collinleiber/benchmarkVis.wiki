@@ -60,10 +60,10 @@ data(large.benchmark)
 
 
 
-# Python: sklearn benchmarks
+# Python: scikit-learn benchmarks
 
 With this demonstation we want to show how our package can easily be combined with tools outside of the R language.
-For this example we will use the python packages [Penn Machine Learning Benchmarks](https://github.com/EpistasisLab/penn-ml-benchmarks)  and [sklearn](http://scikit-learn.org/).
+For this example we will use the python packages [Penn Machine Learning Benchmarks](https://github.com/EpistasisLab/penn-ml-benchmarks) and [scikit-learn ](http://scikit-learn.org/).
 
 Python code (example from pmlb):
 ```python
