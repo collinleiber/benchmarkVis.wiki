@@ -105,7 +105,13 @@ df = pd.DataFrame(data =
                      "algorithm": ["logisticRegression"] * 12 + ["GaussianNB"] * 12,
                      "measure.accuracy": logit_test_scores + gnb_test_scores})
 # Save CSV
-df.to_csv("D:\Downloads\pmlb.csv", index = False, quoting = csv.QUOTE_NONNUMERIC)
+df.to_csv("PATH\pmlb.csv", index = False, quoting = csv.QUOTE_NONNUMERIC)
+```
+
+All you have to do now is to load the created csv file from the shiny application or with following command from R:
+
+```R
+csvImport("PATH/pmlb.csv")
 ```
 
 As you can see the data structure is very flexible and can be used from all kinds of programming languages.
