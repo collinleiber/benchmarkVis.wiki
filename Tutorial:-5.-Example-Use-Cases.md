@@ -2,6 +2,8 @@ To make getting started as easy as possible you can check out our example use ca
 
 # Large mlr benchmark
 
+The first example is a complex mlr benchmark. With traditional benchmark visualization techniques it is a lot of work to create the amount of charts integrated in the benchmarkVis package.
+
 ```r
 library(mlr)
 
