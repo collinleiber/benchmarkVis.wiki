@@ -73,31 +73,39 @@ from sklearn.model_selection import train_test_split
 
 from pmlb import fetch_data, classification_dataset_names
 
+import pandas as pd
+import csv
+
 logit_test_scores = []
 gnb_test_scores = []
 data_size = []
 
+# Classify multiple problem datasets
 for classification_dataset in classification_dataset_names[0:12]:
     X, y = fetch_data(classification_dataset, return_X_y=True)
     train_X, test_X, train_y, test_y = train_test_split(X, y)
 
+    # Our algorithms
     logit = LogisticRegression()
     gnb = GaussianNB()
-
+    
     logit.fit(train_X, train_y)
     gnb.fit(train_X, train_y)
 
+    # Save results
     logit_test_scores.append(logit.score(test_X, test_y))
     gnb_test_scores.append(gnb.score(test_X, test_y))
     data_size.append(len(X))
-    
-import pandas as pd
 
+# Create dataframe
 problem_parameter = list(map(lambda x: "list(size=%s)" % x, data_size))
-df = pd.DataFrame(data = {"problem": classification_dataset_names[0:12] * 2,
+df = pd.DataFrame(data = 
+                     {"problem": classification_dataset_names[0:12] * 2,
                      "problem.parameter": problem_parameter * 2,
                      "algorithm": ["logisticRegression"] * 12 + ["GaussianNB"] * 12,
                      "measure.accuracy": logit_test_scores + gnb_test_scores})
+# Save CSV
+df.to_csv("D:\Downloads\pmlb.csv", index = False, quoting = csv.QUOTE_NONNUMERIC)
 ```
 
 As you can see the data structure is very flexible and can be used from all kinds of programming languages.
