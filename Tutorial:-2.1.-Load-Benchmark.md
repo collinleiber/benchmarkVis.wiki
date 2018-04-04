@@ -1,8 +1,8 @@
 As stated before, there are several ways to load your data into the benchmarkVis package.
 
-# Use a csv or json file 
+# Use a csv, json or Rds file 
 
-If you have a csv/json file which is structured as stated in [1. Data Structure](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-1.-Data-Structure) you can simply use following command to load your benchmark result:
+If you have a csv/json/Rds file which is structured as stated in [1. Data Structure](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-1.-Data-Structure) you can simply use following command to load your benchmark result:
 
 ```r
 csvImport("PATH.TO.CSV.File")
@@ -14,6 +14,11 @@ or
 jsonImport("PATH.TO.JSON.File")
 ```
 
+or 
+
+```r
+rdsImport("PATH.TO.RDS.File")
+```
 After the import a structure check will be run to see if everything is correct.
 
 # Use a wrapper
