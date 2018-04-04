@@ -98,7 +98,7 @@ for classification_dataset in classification_dataset_names[0:12]:
     data_size.append(len(X))
 
 # Create dataframe
-problem_parameter = list(map(lambda x: "list(size=%s)" % x, data_size))
+problem_parameter = list(map(lambda x: "list(size = %s)" % x, data_size))
 df = pd.DataFrame(data = 
                      {"problem": classification_dataset_names[0:12] * 2,
                      "problem.parameter": problem_parameter * 2,
