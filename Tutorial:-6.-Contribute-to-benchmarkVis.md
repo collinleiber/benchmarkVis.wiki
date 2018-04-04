@@ -8,7 +8,7 @@ Basically you can contribute new wrappers and plots.
 
 ## Contribute Plot
 
-There are a few rules regarding new plots. Best practise would be to create a new file named after your plot. Most important all the method names to create charts have to be structured in a special way.
+There are a few rules regarding new plots. Best practice would be to create a new file named after your plot. Most important all the method names to create charts have to be structured in a special way.
 
 For Measure Plots:
 
@@ -30,11 +30,11 @@ createIteration***Plot()
 
 Only if you stay to this convention your plot will be listed with the `listPlots()` method. Please provide a full documentation for your chart.
 
-Last but not least it is good practise to create a new unit test for your chart. Therefore create a new test file in the `tests/testthat` directory named `test_check***Plot`.
+Last but not least it is good practice to create a new unit test for your chart. Therefore create a new test file in the `tests/testthat` directory named `test_check***Plot`.
 
 ## Contribute Wrapper
 
-A second contribution oportunity is the integration of new wrappers. As for the plots best practise would be to create a new file named after your wrapper. It is very important to name the method which calls your wrapper:
+A second contribution opportunity is the integration of new wrappers. Like for plots, best practice would be to create a new file named after your wrapper. It is very important to name the method which calls your wrapper:
 
 ```
 use***Wrapper()
