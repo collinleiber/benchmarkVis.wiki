@@ -75,6 +75,7 @@ from pmlb import fetch_data, classification_dataset_names
 
 logit_test_scores = []
 gnb_test_scores = []
+data_size = []
 
 for classification_dataset in classification_dataset_names[0:12]:
     X, y = fetch_data(classification_dataset, return_X_y=True)
@@ -88,6 +89,15 @@ for classification_dataset in classification_dataset_names[0:12]:
 
     logit_test_scores.append(logit.score(test_X, test_y))
     gnb_test_scores.append(gnb.score(test_X, test_y))
+    data_size.append(len(X))
+    
+import pandas as pd
+
+problem_parameter = list(map(lambda x: "list(size=%s)" % x, data_size))
+df = pd.DataFrame(data = {"problem": classification_dataset_names[0:12] * 2,
+                     "problem.parameter": problem_parameter * 2,
+                     "algorithm": ["logisticRegression"] * 12 + ["GaussianNB"] * 12,
+                     "measure.accuracy": logit_test_scores + gnb_test_scores})
 ```
 
 As you can see the data structure is very flexible and can be used from all kinds of programming languages.
