@@ -56,7 +56,7 @@ data(large.benchmark)
 
 # Batchtools
 
-```
+
 
 # Python: scikit-learn benchmarks
 
