@@ -55,8 +55,152 @@ data(large.benchmark)
 ```
 
 # Batchtools
+```r
+library(ParamHelpers)
+library(mlr)
+library(data.table)
+library(batchtools)
+library(mlbench)
 
 
+measures = list(mlr::mmce, mlr::ber, mlr::timetrain)
+algorithm = c("classif.randomForest", "classif.rpart", "classif.lda")
+wf.task.df = mlbench::mlbench.waveform(500)
+wf.task = makeClassifTask(id = "mlbench.waveform",
+                          data = as.data.frame(wf.task.df),
+                          target = "classes")
+rg.task.df = mlbench::mlbench.ringnorm(500)
+rg.task = makeClassifTask(id = "mlbench.ringnorm",
+                          data = as.data.frame(rg.task.df),
+                          target = "classes")
+dataset = list(mlr::sonar.task, mlr::iris.task, wf.task, rg.task)
+rdesc = mlr::makeResampleDesc("CV", iters = 2L)
+
+tasks = dataset
+learner.names = algorithm
+lrn = makeLearner("classif.randomForest", predict.type = "prob")
+learners = lapply(learner.names, makeLearner)
+rin = makeResampleDesc("CV", iters = 2L)
+
+reg = makeExperimentRegistry(file.dir = NA, make.default = FALSE)
+res = batchmark(
+  learners = learners,
+  task = tasks,
+  resampling = rin,
+  measures = measures,
+  reg = reg
+)
+
+submitJobs(reg = reg)
+success = waitForJobs(reg = reg)
+df = data.frame()
+if (!success) {
+  warning("failed to execute the jobs")
+} else {
+  res = reduceBatchmarkResults(reg = reg)
+  df = as.data.frame(res)
+  dt = setDT(df)
+  groupby = c("problem", "algorithm")
+  aggcol = list("mmce", "ber", "timetrain")
+  do.agg = function(fun, prefix_str, groupby, aggcol, dt) {
+    newtable = aggregate(x = df[, aggcol, with = FALSE],
+                         by = df[, groupby, with = FALSE],
+                         FUN = eval(parse(text = fun)))
+    colnames(newtable) = lapply(
+      colnames(newtable),
+      FUN = function(colname) {
+        if (colname %in% aggcol) {
+          newname = paste(prefix_str, ".", colname, "", sep  = "")
+        }
+        else {
+          colname
+        }
+      }
+    )
+    return(newtable)
+  }
+  do.replication.agg = function(fun, prefix_str, groupby, aggcol, dt) {
+    append.list = function (x) {
+      abc = as.vector(x)
+      return(abc)
+    }
+    newtable = aggregate(x = df[, aggcol, with = FALSE],
+                         by = df[, groupby, with = FALSE],
+                         FUN = append.list)
+    colnames(newtable) = lapply(
+      colnames(newtable),
+      FUN = function(colname) {
+        if (colname %in% aggcol) {
+          newname = paste(prefix_str, ".", colname, "", sep  = "")
+        }
+        else {
+          colname
+        }
+      }
+    )
+    return(newtable)
+  }
+  tmp.df = do.replication.agg(
+    fun = "mean",
+    prefix_str = "list.replication",
+    groupby = c("task.id", "learner.id"),
+    aggcol = c("mmce", "ber", "timetrain"),
+    dt = setDT(df)
+  )
+  agg.df = do.agg(
+    fun = "mean",
+    prefix_str = "measure",
+    groupby = c("task.id", "learner.id"),
+    aggcol = c("mmce", "ber", "timetrain"),
+    dt = setDT(df)
+  )
+  agg.df["list.replication.mmce"] = tmp.df["list.replication.mmce"]
+  agg.df["list.replication.ber"] = tmp.df["list.replication.ber"]
+  agg.df["list.replication.timetrain"] = tmp.df["list.replication.timetrain"]
+}
+agg.df
+print(agg.df)
+new.cols.replication = rep(as.factor("cross-validation"), each = 12)
+new.cols.algorithm.parameter = list()
+i = 1
+for (i in 1:12) {
+  new.cols.algorithm.parameter[[i]] = list()
+}
+new.cols.replication.parameter = list()
+i = 1
+for (i in 1:12) {
+  new.cols.replication.parameter[[i]] = list("iters" = 2)
+}
+agg.df[, "replication"] = new.cols.replication
+agg.df[, "algorithm.parameter"] = new.cols.algorithm.parameter
+agg.df[, "replication.parameter"] = new.cols.replication.parameter
+agg.df
+
+colnames(agg.df)[which(colnames(agg.df) == "task.id")] = "problem"
+colnames(agg.df)[which(colnames(agg.df) == "learner.id")] = "algorithm"
+
+agg.df[, "problem.parameter"] = list(
+  list(target = 'classes'),
+  list(target = 'Species'),
+  list(target = 'classes'),
+  list(target = 'classes'),
+  list(target = 'classes'),
+  list(target = 'Species'),
+  list(target = 'classes'),
+  list(target = 'classes'),
+  list(target = 'classes'),
+  list(target = 'Species'),
+  list(target = 'classes'),
+  list(target = 'classes'),
+  list(target = 'classes'),
+  list(target = 'Species'),
+  list(target = 'classes'),
+  list(target = 'classes')
+)
+
+dt = setDT(agg.df)
+checkStructure(dt)
+```
 
 # Python: scikit-learn benchmarks
 
