@@ -172,9 +172,16 @@ new.dt = data.table::data.table(
   replication.parameter = rep(list("iters" = 2), each = 12)
 )
 # Conbine them
-dt = data.table::setDT(cbind(dt, new.dt))
-```
+batch.benchmark = data.table::setDT(cbind(dt, new.dt))
 
+# Check the structure
+checkStructure(batch.benchmark)
+```
+If you want to play with the result yourself you can load the example by:
+
+```r
+data(batch.benchmark)
+```
 
 # Python: scikit-learn benchmarks
 
