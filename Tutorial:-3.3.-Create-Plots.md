@@ -6,7 +6,7 @@ Afterwards you can select one of the plots that are available for your data (dep
 
 [[/images/shiny/6_choose_plot.png]]
 
-Each plot has some parameters to be set before rendering. If you are not sure about what these parameters exactly mean, don't hesitate to look them up in the package documentation. Many of them come with default values, so you can create charts also without having to deal with all parameters available. Some parameters are basically selection of columns from your table, so in this way you can influence what exactly has to be plotted, while others are rather "technical" such as size of points for a scatter plot etc. After you have set all the values you need, just click on the `Create plot` button:
+Each plot has some parameters to be set before rendering. If you are not sure about what these parameters exactly mean, don't hesitate to look them up in the package documentation. Many of them come with default values, so you can create charts also without having to deal with all parameters available. Some parameters are basically a selection of columns from your table, so in this way you can influence what exactly has to be plotted, while others are rather "technical" such as size of points for a scatter plot etc. After you have set all the values you need, just click on the `Create plot` button:
 
 [[/images/shiny/7_plot_select_parameters.png]]
 
