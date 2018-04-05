@@ -58,7 +58,7 @@ data(large.benchmark)
 
 # Batchtools
 The second example using batchtools to get a benchmark result. The batchtools use multi-core to run the benchmark.
-[comment]: 93147247af92a2f716c4c700a0726c89
+[//]: 93147247af92a2f716c4c700a0726c89
 ```R
 # Measures
 measures = list(mlr::mmce, mlr::ber, mlr::timetrain)
