@@ -155,14 +155,14 @@ if (!success) {
     prefix_str = "list.replication",
     groupby = c("task.id", "learner.id"),
     aggcol = c("mmce", "ber", "timetrain"),
-    dt = data.table::setDT(df)
+    dt = setDT(df)
   )
   agg.df = do.agg(
     fun = "mean",
     prefix_str = "measure",
     groupby = c("task.id", "learner.id"),
     aggcol = c("mmce", "ber", "timetrain"),
-    dt = data.table::setDT(df)
+    dt = setDT(df)
   )
   agg.df["list.replication.mmce"] = tmp.df["list.replication.mmce"]
   agg.df["list.replication.ber"] = tmp.df["list.replication.ber"]
