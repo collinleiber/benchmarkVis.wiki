@@ -171,7 +171,7 @@ new.dt = data.table::data.table(
   algorithm.parameter = rep(list(), each = 12),
   replication.parameter = rep(list("iters" = 2), each = 12)
 )
-# Conbine them
+# Combine them
 batch.benchmark = data.table::setDT(cbind(dt, new.dt))
 
 # Check the structure
