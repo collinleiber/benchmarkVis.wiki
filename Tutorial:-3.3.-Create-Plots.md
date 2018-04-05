@@ -14,7 +14,7 @@ Your plot will be rendered below:
 
 [[/images/shiny/8_plot_render.png]]
 
-You also have a possibility to save the current plot internally for the later use in the app. There is a text input field where you can provide a name for your plot (or just leave it unchanged as a default name will be automatically created based on the plot's name). Then click on the `Save this plot in 'Saved Plots'` button:
+You also have the possibility to save the current plot internally for the later use in the app. There is a text input field where you can provide a name for your plot (or just leave it unchanged as a default name will be automatically created based on the plot's name). Then click on the `Save this plot in 'Saved Plots'` button:
 
 [[/images/shiny/8_plot_save.png]]
 
