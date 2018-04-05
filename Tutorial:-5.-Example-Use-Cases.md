@@ -6,6 +6,7 @@ The first example is a complex mlr benchmark. With traditional benchmark visuali
 
 ```r
 library(mlr)
+library(benchmarkVis)
 
 # Learners
 lrns = list(makeLearner("classif.lda"), makeLearner("classif.rpart"),
@@ -234,6 +235,8 @@ df.to_csv("PATH\pmlb.csv", index = False, quoting = csv.QUOTE_NONNUMERIC)
 All you have to do now is to load the created csv file from the shiny application or with following command from R:
 
 ```R
+library(benchmarkVis)
+
 csvImport("PATH/pmlb.csv")
 ```
 
