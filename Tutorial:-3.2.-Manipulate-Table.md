@@ -1,7 +1,7 @@
 The `Data table` tab provides an interactive data table as well as possibilities for its transformation with R basic or user-defined functions. 
 
 **Aggregation**
-Choose columns for grouping, an aggregation function (you can also apply more than one at once, the functions should be separated by a comma (,)) as well as column you want to aggregate. Aggregation function could be one of R basic aggregation functions like _mean_, _sd_, _var_ etc. or your own function. In this case you have to write the function code directly in to the text input field `Aggregation Function`, e.g. `function(x) {sum(x)}`). Note: only valid aggregation functions will have some effect on the table, i.e. your function should return one numeric value for a given vector of numeric values.
+Choose columns for grouping, an aggregation function (you can also apply more than one at once, the functions should be separated by a comma (,)) as well as columns you want to aggregate. Aggregation function could be one of R basic aggregation functions like _mean_, _sd_, _var_ etc. or your own function. In this case you have to write the function code directly in to the text input field `Aggregation Function`, e.g. `function(x) {sum(x)}`). Note: only valid aggregation functions will have some effect on the table, i.e. your function should return one numeric value for a given vector of numeric values.
 
 [[/images/shiny/5_aggregation.png]]
 
