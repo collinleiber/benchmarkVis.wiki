@@ -1,6 +1,6 @@
 All the functionalities of the package are also provided from an interactive shiny application. Therefore simply load the benchmarkVis package and run the R command:
 
-```
+```r
 runShinyApp()
 ```
 
