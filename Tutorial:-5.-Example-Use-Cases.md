@@ -58,137 +58,49 @@ data(large.benchmark)
 ```
 
 # Batchtools
-The second example uses the batchtools package to execude a benchmark. The batchtools package uses multi-cores to run the benchmark.
+The second example shows how [batchtools](https://github.com/mllg/batchtools) package can be combined with [microbenchmark](https://github.com/joshuaulrich/microbenchmark/) to compare and visualize the results of running different sort algorithms with benchmarkVis. 
 ```R
-library(mlr)
-library(mlbench)
 library(batchtools)
+library(microbenchmark)
 library(data.table)
 library(benchmarkVis)
 
-# Measures
-measures = list(mmce, ber, timetrain)
-# Algorithms
-algorithm = c("classif.randomForest", "classif.rpart", "classif.lda")
-# Tasks
-wf.task.df = mlbench.waveform(500)
-wf.task = makeClassifTask(id = "mlbench.waveform",
-                               data = as.data.frame(wf.task.df),
-                               target = "classes")
-rg.task.df = mlbench.ringnorm(500)
-rg.task = makeClassifTask(id = "mlbench.ringnorm",
-                               data = as.data.frame(rg.task.df),
-                               target = "classes")
-tasks = list(sonar.task, iris.task, wf.task, rg.task)
-# Resample
-rdesc = makeResampleDesc("CV", iters = 2L)
+# Create registry
+registry = makeExperimentRegistry()
 
-# Learners
-learner.names = algorithm
-lrn = makeLearner("classif.randomForest", predict.type = "prob")
-learners = lapply(learner.names,  makeLearner)
-rin = makeResampleDesc("CV", iters = 2L)
+# Define problem
+values = sample(1:500,100000,replace=T)
+addProblem(name = "values", data = values, seed = 42)
 
-# Make and run batch task
-reg = makeExperimentRegistry(file.dir = NA, make.default = FALSE)
-res = batchmark(
-  learners = learners,
-  task = tasks,
-  resampling = rin,
-  measures = measures,
-  reg = reg
-)
-
-# run our tasks
-submitJobs(reg = reg)
-success = waitForJobs(reg = reg)
-df = data.frame()
-if (!success) {
-  warning("failed to execute the jobs")
-} else {
-  res = reduceBatchmarkResults(reg = reg)
-  df = as.data.frame(res)
-  dt = setDT(df)
-  groupby = c("problem", "algorithm")
-  aggcol = list("mmce", "ber", "timetrain")
-  do.agg = function(fun, prefix_str, groupby, aggcol, dt) {
-    newtable = aggregate(x = df[, aggcol, with = FALSE],
-                         by = df[, groupby, with = FALSE],
-                         FUN = eval(parse(text = fun)))
-    colnames(newtable) = lapply(
-      colnames(newtable),
-      FUN = function(colname) {
-        if (colname %in% aggcol) {
-          newname = paste(prefix_str, ".", colname, "", sep  = "")
-        }
-        else {
-          colname
-        }
-      }
-    )
-    return(newtable)
-  }
-  do.replication.agg = function(fun, prefix_str, groupby, aggcol, dt) {
-    append.list = function (x) {
-      abc = as.factor(c(x))
-      return(abc)
-    }
-    newtable = aggregate(x = df[, aggcol, with = FALSE],
-                         by = df[, groupby, with = FALSE],
-                         FUN = append.list)
-    colnames(newtable) = lapply(
-      colnames(newtable),
-      FUN = function(colname) {
-        if (colname %in% aggcol) {
-          newname = paste(prefix_str, ".", colname, "", sep  = "")
-        }
-        else {
-          colname
-        }
-      }
-    )
-    return(newtable)
-  }
-  # Get replication data
-  tmp.df = do.replication.agg(
-    fun = "mean",
-    prefix_str = "list.replication",
-    groupby = c("task.id", "learner.id"),
-    aggcol = c("mmce", "ber", "timetrain"),
-    dt = setDT(df)
-  )
-  agg.df = do.agg(
-    fun = "mean",
-    prefix_str = "measure",
-    groupby = c("task.id", "learner.id"),
-    aggcol = c("mmce", "ber", "timetrain"),
-    dt = setDT(df)
-  )
-  agg.df["list.replication.mmce"] = tmp.df["list.replication.mmce"]
-  agg.df["list.replication.ber"] = tmp.df["list.replication.ber"]
-  agg.df["list.replication.timetrain"] = tmp.df["list.replication.timetrain"]
-  dt = agg.df
+# Define an algorithm for each of sort algorithms we want to benchmark
+shell.wrapper = function(data, job, instance, ...) {
+  microbenchmark(sort(data, method="shell"), times=10)
 }
-# Change name
-setnames(dt, old = "task.id", new = "problem")
-setnames(dt, old = "learner.id", new = "algorithm")
-# A new datatable with three columns
-new.dt = data.table(
-  replication = rep(as.factor("cross-validation"), each = 12),
-  algorithm.parameter = rep(list(), each = 12),
-  replication.parameter = rep(list("iters" = 2), each = 12)
-)
-# Combine them
-batch.benchmark = setDT(cbind(dt, new.dt))
+addAlgorithm(name = "shell", fun = shell.wrapper)
+
+radix.wrapper = function(data, job, instance, ...) {
+  microbenchmark(sort(data, method="radix"), times=10)
+}
+addAlgorithm(name = "radix", fun = radix.wrapper)
+
+quick.wrapper = function(data, job, instance, ...) {
+  microbenchmark(sort(data, method="quick"), times=10)
+}
+addAlgorithm(name = "quick", fun = quick.wrapper)
+
+# Add experiments and run jobs
+addExperiments()
+submitJobs()
+waitForJobs()
+
+# Convert the result to a benchmarkVis compatible data table
+convert.to.benchmark = lapply(reduceResultsDataTable()$result, useMicrobenchmarkWrapper)
+sort.benchmark = Reduce(rbind, convert.to.benchmark)
 
 # Check the structure
-checkStructure(batch.benchmark)
+checkStructure(sort.benchmark)
 ```
-If you want to play with the result yourself you can load the example by:
-
-```r
-data(batch.benchmark)
-```
+Now you can use `sort.benchmark` as input for shiny application (you only have to export it to a file) or just use the benchmarkVis functions on it directly from your console.
 
 # Python: scikit-learn benchmarks
 
@@ -238,7 +150,7 @@ df = pd.DataFrame(data =
 df.to_csv("PATH/pmlb.csv", index = False, quoting = csv.QUOTE_NONNUMERIC)
 ```
 
-All you have to do now is to load the created csv file from the shiny application or with following command from R:
+All you have to do now is to load the created csv file to the shiny application or with the following command from R:
 
 ```R
 library(benchmarkVis)
