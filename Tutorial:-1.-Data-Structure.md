@@ -132,7 +132,7 @@ saveRDS(table, file = "PATH/file.rds")
 
 Then it can later be loaded with a file wrapper.
 
-Alternatively you could use the wrapper and save the created table as a json or csv file.
+Alternatively you could use the wrapper and save the created table as a csv, json or rds file.
 
 ---
 
