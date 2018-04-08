@@ -54,7 +54,7 @@ checkStructure(dt)
 
 If it returnes `TRUE` everything is fine else it will result in an error. For all other input strategies this structure check is executed automatically.
 
-You can use the created data table with the shiny application by saving it as a csv or json file. Just use:
+You can use the created data table with the shiny application by saving it as a csv, json or rds file. Just use:
 
 ```r
 csvExport(dt)
@@ -64,6 +64,12 @@ or
 
 ```r
 jsonExport(dt)
+```
+
+or
+
+```r
+rdsExport(dt)
 ```
 
 ## 2. Use csv file
