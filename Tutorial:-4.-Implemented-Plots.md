@@ -82,6 +82,12 @@ Method: `createRankMatrixBarPlot`
 
 [[/images/plots/rankMatrixBarPlot.png]]
 
+### Measure Matrix Plot
+
+Method: `createMeasureMatrixPlot`
+
+[[/images/plots/measureMatrixPlot.png]]
+
 ### Radar Plot
 
 Method: `createRadarPlot`
@@ -143,6 +149,12 @@ Method: `createListDensityPlot`
 Method: `createListDensityRankPlot`
 
 [[/images/plots/listDensityRankPlot.png]]
+
+### List Measure Matrix Plot
+
+Method: `createListMeasureMatrixPlot`
+
+[[/images/plots/listMeasureMatrixPlot.png]]
 
 ## Iteration Plots
 
