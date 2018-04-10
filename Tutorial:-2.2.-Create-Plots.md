@@ -47,7 +47,19 @@ The result can look like:
 
 [[/images/plots/barPlotF.png]]
 
+# Plot parameters
+
 If you don't know the needed arguments of a specific plot, take a look into the package documentation. As most of the plots are created with plotly you can interactivly change the visualization.
+
+To get more infomration about the components of your data table execude following commands:
+
+```
+getMeasures(data.table)
+getLists(data.table)
+getIterationAlgorithms(data.table)
+getMainColumns(data.table)
+getParameterColumns(data.table)
+```
 
 ---
 
