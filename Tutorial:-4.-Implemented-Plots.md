@@ -26,7 +26,13 @@ Method: `createScatterPlot`
 
 Method: `createDensityPlot`
 
+Parameter: `stacked = FALSE`
+
 [[/images/plots/densityPlot.png]]
+
+Parameter: `stacked = TRUE`
+
+[[/images/plots/densityPlotT.png]]
 
 ### Density Rank Plot
 
