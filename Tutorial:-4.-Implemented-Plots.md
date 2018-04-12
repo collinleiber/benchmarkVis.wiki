@@ -204,7 +204,7 @@ Parameter: `parameter = none`
 
 Parameter: `cumulative.function = "mean"`
 
-Parameter: `parameter = C`
+Parameter: `parameter = "C"`
 
 [[/images/plots/iterationLinePlotMean.png]]
 
