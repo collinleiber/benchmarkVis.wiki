@@ -198,9 +198,13 @@ Method: `createIterationLinePlot`
 
 Parameter: `cumulative.function = "id"`
 
+Parameter: `parameter = none`
+
 [[/images/plots/iterationLinePlotId.png]]
 
 Parameter: `cumulative.function = "mean"`
+
+Parameter: `parameter = C`
 
 [[/images/plots/iterationLinePlotMean.png]]
 
