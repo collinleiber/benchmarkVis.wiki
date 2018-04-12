@@ -146,7 +146,13 @@ Parameter: `show.histogram = TRUE`
 
 Method: `createListDualMeasurePlot`
 
+Parameter: `regression.line = FALSE`
+
 [[/images/plots/listDualMeasurePlot.png]]
+
+Parameter: `regression.line = TRUE`
+
+[[/images/plots/listLinePlotMeanT.png]]
 
 ### List Box Plot
 
