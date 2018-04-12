@@ -232,6 +232,31 @@ Parameter: `plot.area = TRUE`
 
 [[/images/plots/iterationDualParameterPlotT.png]]
 
+### Iteration Scatter Plot
+
+Method: `createIterationScatterPlot`
+
+[[/images/plots/iterationScatterPlot.png]]
+
+
+### Iteration Box Plot
+
+Method: `createIterationBoxPlot`
+
+[[/images/plots/iterationBoxPlot.png]]
+
+### Iteration Density Plot
+
+Method: `createIterationDensityPlot`
+
+[[/images/plots/iterationDensityPlot.png]]
+
+### Iteration Measure Matrix Plot
+
+Method: `createIterationMeasureMatrixPlot`
+
+[[/images/plots/iterationMeasureMatrixPlot.png]]
+
 ---
 
 [**Next - 5. Example Use Case**](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-5.-Example-Use-Cases)
