@@ -98,7 +98,13 @@ Parameter: `stacked = TRUE`
 
 Method: `createRankMatrixBarPlot`
 
+Parameter: `stacked = TRUE`
+
 [[/images/plots/rankMatrixBarPlot.png]]
+
+Parameter: `stacked = FALSE`
+
+[[/images/plots/rankMatrixBarPlotF.png]]
 
 ### Measure Matrix Plot
 
