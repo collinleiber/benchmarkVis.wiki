@@ -78,9 +78,17 @@ Parameter: `group.color = FALSE`
 
 [[/images/plots/barPlotF.png]]
 
+Parameter: `color.by = problem`
 Parameter: `group.color = TRUE`
+Parameter: `stacked = FALSE`
 
 [[/images/plots/barPlotT.png]]
+
+Parameter: `color.by = problem`
+Parameter: `group.color = TRUE`
+Parameter: `stacked = TRUE`
+
+[[/images/plots/barPlotTT.png]]
 
 ### Rank Matrix Bar Plot
 
