@@ -132,9 +132,13 @@ Method: `createListLinePlot`
 
 Parameter: `cumulative.function = "id"`
 
+Parameter: `show.histogram = FALSE`
+
 [[/images/plots/listLinePlotId.png]]
 
 Parameter: `cumulative.function = "mean"`
+
+Parameter: `show.histogram = TRUE`
 
 [[/images/plots/listLinePlotMean.png]]
 
