@@ -152,7 +152,7 @@ Parameter: `regression.line = FALSE`
 
 Parameter: `regression.line = TRUE`
 
-[[/images/plots/listLinePlotMeanT.png]]
+[[/images/plots/listDualMeasurePlotT.png]]
 
 ### List Box Plot
 
