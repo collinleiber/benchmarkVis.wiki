@@ -57,19 +57,19 @@ If it returns `TRUE` everything is fine else it will result in an error. For all
 You can use the created data table with the shiny application by saving it as a csv, json or rds file. Just use:
 
 ```r
-csvExport(dt)
+csvExport(dt, file.path = "PATH")
 ```
 
 or
 
 ```r
-jsonExport(dt)
+jsonExport(dt, file.path = "PATH")
 ```
 
 or
 
 ```r
-rdsExport(dt)
+rdsExport(dt, file.path = "PATH")
 ```
 
 ## 2. Use csv file
