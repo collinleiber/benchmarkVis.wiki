@@ -36,7 +36,7 @@ One special case occurs if you change algorithm parameters through multiple iter
 
 To see all so called `iteartion algorithms` in your data table just execude:
 
-```
+```r
 getIterationAlgorithms(data.table)
 ```
 
