@@ -4,7 +4,7 @@ In this section we will describe the input data structure of the benchmarkVis pa
 
 | problem | problem.parameter | algorithm | algorithm.parameter | replication | replication.parameter | measure.* | list.* |
 |---|---|---|---|---|---|---|---|
-| charachter | list | charachter | list | charachter | list | numeric | vector |
+| character | list | character | list | character | list | numeric | vector |
 | mandatory | optional | mandatory | optional | optional | optional | optional | optional |
 
 As you can see, each column has a fixed name and data type. Also some of the columns are optional while others are mandatory.
