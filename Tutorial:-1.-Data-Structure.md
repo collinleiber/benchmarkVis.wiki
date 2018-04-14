@@ -4,7 +4,7 @@ In this section we will describe the input data structure of the benchmarkVis pa
 
 | problem | problem.parameter | algorithm | algorithm.parameter | replication | replication.parameter | measure.* | list.* |
 |---|---|---|---|---|---|---|---|
-| factor | list | factor | list | factor | list | numeric | vector |
+| charachter | list | charachter | list | charachter | list | numeric | vector |
 | mandatory | optional | mandatory | optional | optional | optional | optional | optional |
 
 As you can see, each column has a fixed name and data type. Also some of the columns are optional while others are mandatory.
@@ -63,7 +63,7 @@ replication = c("none", "none", "none")
 replication.parameter = list(list(), list(), list())
 measure.abc = c(16, 23, 52)
 list.measure = list(c(1, 2, 3), c(1, 2, 5), c(3, 5, 3))
-dt = data.table(problem, problem.parameter, algorithm, algorithm.parameter, replication, replication.parameter, measure.abc, list.measure, stringsAsFactors = TRUE)
+dt = data.table(problem, problem.parameter, algorithm, algorithm.parameter, replication, replication.parameter, measure.abc, list.measure)
 ```
 
 This will result in:
