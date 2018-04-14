@@ -10,7 +10,7 @@ These are devided into the categories:
 * List
 * Iteration
 
-In this chapter we want to show a few examples of the charts already implemented in the benchmarkVis package.
+In this chapter we want to show a few examples of the charts already implemented in the benchmarkVis package. Some plots can change significantly with one parameter in these cases we will provide multiple examples for a plot.
 
 # Examples
 
