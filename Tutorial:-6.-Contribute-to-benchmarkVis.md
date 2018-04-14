@@ -34,7 +34,7 @@ Last but not least it is good practice to create a new unit test for your chart.
 
 ## Contribute Wrapper
 
-A second contribution opportunity is the integration of new wrappers. Like for plots, best practice would be to create a new file named after your wrapper. It is very important to name the method which calls your wrapper:
+A second contribution opportunity is the integration of new wrappers. As for plots, best practice would be to create a new file named after your wrapper. It is very important to name the method which calls your wrapper:
 
 ```
 use***Wrapper()
