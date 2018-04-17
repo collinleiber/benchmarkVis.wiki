@@ -1,25 +1,27 @@
-The main feature of the package is to create different kinds of plots. These can roughly be devided into three groups:
+The main feature of the package is to create different kinds of plots. These can roughly be devided into four groups:
 
 * Measure plots
 * List plots
-* Iteration plots
+* Parameter plots
+* Tuning plots
 
 Following list gives an overview about all implemented plots and their corresponding group.
 
-| Measure Plot | List Plot | Iteration Plot |
-|---|---|---|
-| Dual Measure Plot | Dual Measure Plot | Dual Measure Plot |
-| Measure Matrix Plot | Measure Matrix Plot | Measure Matrix Plot |
-| Box Plot | Box Plot | Box Plot |
-| Scatter Plot | Scatter Plot | Scatter Plot |
-| Density Plot | Density Plot | Density Plot |
-| Summary Plot | Line Plot | Line Plot |
-| Rank Matrix Bar Plot | Rank Matrix Bar Plot | Parameter Plot |
-| Density Rank Plot | Density Rank Plot | Dual Parameter Plot |
-| Parallel Coordinates Plot | | |
-| Radar Plot | | |
-| Rank Plot | | |
-| Bar Plot | | |
+| Measure Plot | List Plot | Parameter Plot | Tuning Plot |
+|---|---|---|---|
+| Box Plot | Box Plot | Box Plot | |
+| Scatter Plot | Scatter Plot | Scatter Plot | |
+| Density Plot | Density Plot | Density Plot | |
+| Dual Measure Plot | Dual Measure Plot | Dual Plot | |
+| Measure Matrix Plot | Measure Matrix Plot | Measure Matrix Plot | |
+| Density Rank Plot | Density Rank Plot | | |
+| Rank Matrix Bar Plot | Rank Matrix Bar Plot | | |
+| | Line Plot | | Line Plot |
+| Summary Plot | | | |
+| Parallel Coordinates Plot | | | |
+| Radar Plot | | | |
+| Rank Plot | | | |
+| Bar Plot | | | |
 
 There is no guarantee that the list provided above is up to date. 
 To see a full list with all possible charts use the method:
@@ -56,9 +58,9 @@ To get more information about the components of your data table execude followin
 ```
 getMeasures(data.table)
 getLists(data.table)
-getIterationAlgorithms(data.table)
 getMainColumns(data.table)
 getParameterColumns(data.table)
+getTunings(data.table)
 ```
 
 ---
