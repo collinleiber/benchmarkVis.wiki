@@ -2,7 +2,7 @@ At first you have to decide which data you want to plot - the original benchmark
 
 [[/images/shiny/6_plots_select_data.png]]
 
-Afterwards you can select one of the plots that are available for your data (depends on the presence of "measure" or "list" columns and "iteration" field in `algorithm.parameter`, see [Create Plots](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-2.2.-Create-Plots) for more information):
+Afterwards you can select one of the plots that are available for your data (depends on the presence of "measure" or "list" columns, "*.parameter" columns and "iteration" field in `algorithm.parameter`, see [Create Plots](https://github.com/collinleiber/benchmarkVis/wiki/Tutorial:-2.2.-Create-Plots) for more information):
 
 [[/images/shiny/6_choose_plot.png]]
 
