@@ -34,7 +34,7 @@ The main columns always consist of `problem` and `algorithm` and can also contai
 
 One special case occurs if you try to tune your algorithm by changing its parameters through multiple iterations. If this is the case you need to add the numeric field `iteration` to the algorithm.parameter list of the corresponding algorithm. It is important that no value occurs multiple times for the same combination of problem, algorithm and replication.
 
-To see all tuning combinations in your data table just execude:
+To see all tuning combinations in your data table just execute:
 
 ```r
 getTunings(data.table)
