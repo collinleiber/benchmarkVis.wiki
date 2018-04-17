@@ -193,53 +193,41 @@ Method: `createListMeasureMatrixPlot`
 
 ## Parameter Plots
 
-### Iteration Dual Measure Plot
+### Parameter Scatter Plot
 
-Method: `createIterationDualMeasurePlot`
+Method: `createParameterScatterPlot`
 
-[[/images/plots/iterationDualMeasurePlot.png]]
+[[/images/plots/parameterScatterPlot.png]]
 
-### Iteration Parameter Plot
+### Parameter Dual Plot
 
-Method: `createIterationParameterPlot`
-
-[[/images/plots/iterationParameterPlot.png]]
-
-### Iteration Dual Parameter Plot
-
-Method: `createIterationDualParameterPlot`
+Method: `createParameterDualPlot`
 
 Parameter: `plot.area = FALSE`
 
-[[/images/plots/iterationDualParameterPlotF.png]]
+[[/images/plots/parameterDualPlotF.png]]
 
 Parameter: `plot.area = TRUE`
 
-[[/images/plots/iterationDualParameterPlotT.png]]
+[[/images/plots/parameterDualPlotT.png]]
 
-### Iteration Scatter Plot
+### Parameter Box Plot
 
-Method: `createIterationScatterPlot`
+Method: `createParameterBoxPlot`
 
-[[/images/plots/iterationScatterPlot.png]]
+[[/images/plots/parameterBoxPlot.png]]
 
-### Iteration Box Plot
+### Parameter Density Plot
 
-Method: `createIterationBoxPlot`
+Method: `createParameterDensityPlot`
 
-[[/images/plots/iterationBoxPlot.png]]
+[[/images/plots/parameterDensityPlot.png]]
 
-### Iteration Density Plot
+### Parameter Measure Matrix Plot
 
-Method: `createIterationDensityPlot`
+Method: `createParameterMeasureMatrixPlot`
 
-[[/images/plots/iterationDensityPlot.png]]
-
-### Iteration Measure Matrix Plot
-
-Method: `createIterationMeasureMatrixPlot`
-
-[[/images/plots/iterationMeasureMatrixPlot.png]]
+[[/images/plots/parameterMeasureMatrixPlot.png]]
 
 ## Tuning Plots
 
@@ -249,15 +237,15 @@ Method: `createTuningLinePlot`
 
 Parameter: `cumulative.function = "id"`
 
-Parameter: `parameter = none`
+Parameter: `tuning.parameter = none`
 
-[[/images/plots/iterationLinePlotId.png]]
+[[/images/plots/tuningLinePlotId.png]]
 
 Parameter: `cumulative.function = "mean"`
 
-Parameter: `parameter = "C"`
+Parameter: `tuning.parameter = "C"`
 
-[[/images/plots/iterationLinePlotMean.png]]
+[[/images/plots/tuningLinePlotMin.png]]
 
 ---
 
