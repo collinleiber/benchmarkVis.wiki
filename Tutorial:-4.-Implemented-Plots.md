@@ -241,7 +241,7 @@ Parameter: `tuning.parameter = none`
 
 [[/images/plots/tuningLinePlotId.png]]
 
-Parameter: `cumulative.function = "mean"`
+Parameter: `cumulative.function = "min"`
 
 Parameter: `tuning.parameter = "C"`
 
