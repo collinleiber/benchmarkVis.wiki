@@ -191,23 +191,7 @@ Method: `createListMeasureMatrixPlot`
 
 [[/images/plots/listMeasureMatrixPlot.png]]
 
-## Iteration Plots
-
-### Iteration Line Plot
-
-Method: `createIterationLinePlot`
-
-Parameter: `cumulative.function = "id"`
-
-Parameter: `parameter = none`
-
-[[/images/plots/iterationLinePlotId.png]]
-
-Parameter: `cumulative.function = "mean"`
-
-Parameter: `parameter = "C"`
-
-[[/images/plots/iterationLinePlotMean.png]]
+## Parameter Plots
 
 ### Iteration Dual Measure Plot
 
@@ -239,7 +223,6 @@ Method: `createIterationScatterPlot`
 
 [[/images/plots/iterationScatterPlot.png]]
 
-
 ### Iteration Box Plot
 
 Method: `createIterationBoxPlot`
@@ -257,6 +240,24 @@ Method: `createIterationDensityPlot`
 Method: `createIterationMeasureMatrixPlot`
 
 [[/images/plots/iterationMeasureMatrixPlot.png]]
+
+## Tuning Plots
+
+### Tuning Line Plot
+
+Method: `createTuningLinePlot`
+
+Parameter: `cumulative.function = "id"`
+
+Parameter: `parameter = none`
+
+[[/images/plots/iterationLinePlotId.png]]
+
+Parameter: `cumulative.function = "mean"`
+
+Parameter: `parameter = "C"`
+
+[[/images/plots/iterationLinePlotMean.png]]
 
 ---
 
