@@ -60,6 +60,7 @@ getMeasures(data.table)
 getLists(data.table)
 getMainColumns(data.table)
 getParameterColumns(data.table)
+getParameters(data.table, parameter.column)
 getTunings(data.table)
 ```
 
