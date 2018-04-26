@@ -22,10 +22,16 @@ For List Plots:
 createList***Plot()
 ```
 
-For Iteration Plots:
+For Parameter Plots:
 
 ```
-createIteration***Plot()
+createParameter***Plot()
+```
+
+For Tuning Plots:
+
+```
+createTuning***Plot()
 ```
 
 Only if you stay to this convention your plot will be listed with the `listPlots()` method. Please provide a full documentation for your chart.
